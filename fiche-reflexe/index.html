@@ -64,6 +64,11 @@ tbody th { background: var(--fond-doux); font-weight: 600; width: 22%; }
 .sources { font-size: 11.5px; color: var(--discret); line-height: 1.4; }
 
 .bas { display: flex; justify-content: space-between; align-items: flex-end; gap: 6mm; border-top: 1px solid var(--trait); padding-top: 3mm; margin-top: auto; }
+.appli { display: flex; gap: 4mm; align-items: center; }
+.appli img { width: 24mm; height: 24mm; flex: none; }
+.appli figcaption { font: 500 7.5px/1.2 var(--font-donnees); letter-spacing: .06em; text-transform: uppercase; color: var(--discret); text-align: center; margin-top: 1mm; }
+.appli figure { margin: 0; }
+.appli a { color: var(--bleu); }
 .preuve { font-size: 12.5px; max-width: 80mm; }
 .preuve b { color: var(--cuivre); }
 .pied-logos { display: flex; gap: 8mm; align-items: flex-end; }
@@ -165,7 +170,10 @@ tbody th { background: var(--fond-doux); font-weight: 600; width: 22%; }
   <p class="sources">Sources : Code de commerce, art. L133-1 (présomption de responsabilité du transporteur), L133-3 (lettre de réserve), L133-6 (prescription), L132-5 et L132-6 (commissionnaire de transport) ; convention CMR (Genève, 1956), art. 9, 17, 23, 30 et 32 ; contrat type général (décret n° 2017-461). Document d'information, qui ne constitue pas un conseil juridique : vérifiez chaque règle avec votre conseil pour votre situation.</p>
 
   <footer class="bas">
-    <p class="preuve"><b>La photo du quai, datée et vérifiable.</b> VériHash Pro™ scelle la photo prise au chargement ou à la livraison et en fait une attestation vérifiable par QR code. En complément de vos réserves écrites.<br>verihash.vecteur31.fr · info@vecteur31.fr</p>
+    <div class="appli">
+      <figure><img src="logos/qr-application.png" alt="QR code vers l'application VériHash Pro™ (verihash.vecteur31.fr)"><figcaption>Application</figcaption></figure>
+      <p class="preuve"><b>La photo du quai, datée et vérifiable.</b> VériHash Pro™ scelle la photo prise au chargement ou à la livraison et en fait une attestation vérifiable par QR code. En complément de vos réserves écrites.<br><a href="https://verihash.vecteur31.fr/">verihash.vecteur31.fr</a> · info@vecteur31.fr</p>
+    </div>
     <div>
       <div class="pied-logos">
         <figure><figcaption>Accompagné par</figcaption><div class="logos"><img src="logos/web-bge-sud-ouest.png" alt="BGE Sud-Ouest"></div></figure>

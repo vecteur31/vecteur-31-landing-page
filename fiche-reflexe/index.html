@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<base href="/fiche-reflexe/">
+<title>Fiche réflexe — litige transport et logistique, les 10 points</title>
+<meta name="description" content="Palette abîmée, manquant, retard : les 10 réflexes pour constituer un dossier de litige transport ou logistique, et le tableau des délais de réserve.">
+<meta property="og:title" content="Fiche réflexe — litige transport et logistique, les 10 points">
+<meta property="og:description" content="Les 10 réflexes pour constituer un dossier de litige transport ou logistique, et le tableau des délais de réserve.">
+<meta property="og:type" content="website">
+<style>
+:root {
+  --encre: #0d1a33; --papier: #ffffff; --trait: #d5dbe6; --discret: #56637a;
+  --bleu: #0055a5; --cuivre: #a65a24; --cuivre-fond: #f6ebe2; --fond-doux: #f3f5f9; --rouge: #9b2c2c; --vert: #157a4f;
+  --font-titre: "Archivo", "Arial Narrow", Arial, sans-serif;
+  --font-texte: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --font-donnees: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; background: #e6e9ef; color: var(--encre); font: 15px/1.45 var(--font-texte); }
+h1, h2, h3 { font-family: var(--font-titre); font-stretch: 112%; margin: 0; line-height: 1.12; text-wrap: balance; }
+p { margin: 0; }
+.feuille { max-width: 210mm; margin: 24px auto; background: var(--papier); padding: 9mm 13mm 7mm;
+  display: flex; flex-direction: column; gap: 4mm; box-shadow: 0 10px 30px -12px rgba(13,26,51,.35); }
+
+.haut { display: flex; justify-content: space-between; align-items: center; gap: 12px; border-bottom: 1px solid var(--trait); padding-bottom: 3mm; }
+.marque { display: flex; align-items: center; gap: 10px; }
+.marque img { height: 13mm; }
+.marque-nom { font: 700 17px/1 var(--font-titre); font-stretch: 112%; }
+.marque-nom span { color: var(--cuivre); }
+.signature { font: 500 9.5px/1.2 var(--font-donnees); letter-spacing: .12em; text-transform: uppercase; color: var(--cuivre); margin-top: 4px; }
+.public { font: 500 9.5px/1.35 var(--font-donnees); letter-spacing: .08em; text-transform: uppercase; color: var(--discret); text-align: right; }
+
+.etiquette { font: 500 10px/1.2 var(--font-donnees); letter-spacing: .14em; text-transform: uppercase; color: var(--cuivre); margin-bottom: 1.5mm; }
+h1 { font-size: 27px; font-weight: 800; letter-spacing: -.015em; }
+h1 em { font-style: normal; color: var(--cuivre); }
+.chapo { font-size: 15px; color: var(--discret); margin-top: 2mm; max-width: 70ch; }
+
+.boutons { display: flex; flex-wrap: wrap; gap: 10px; }
+.boutons a, .boutons button { font: 600 15px/1 var(--font-texte); padding: 11px 16px; border-radius: 8px; border: 1.5px solid var(--bleu);
+  color: var(--bleu); background: #fff; text-decoration: none; cursor: pointer; }
+.boutons a.plein { background: var(--bleu); color: #fff; }
+
+.quai { background: var(--cuivre-fond); border-left: 4px solid var(--cuivre); border-radius: 6px; padding: 3mm 4mm; }
+.quai h2 { font-size: 16px; margin-bottom: 1.5mm; }
+.quai ol { margin: 0; padding-left: 1.3em; }
+.quai li { margin-bottom: .6mm; }
+.reserves { display: grid; grid-template-columns: 1fr 1.6fr; gap: 3mm; margin-top: 2mm; }
+.reserve { background: #fff; border-radius: 5px; padding: 2mm 3mm; font-size: 13.5px; }
+.reserve b { font: 600 10px/1.2 var(--font-donnees); letter-spacing: .1em; display: block; margin-bottom: 1mm; }
+.reserve.non b { color: var(--rouge); } .reserve.oui b { color: var(--vert); }
+
+.points { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 2.2mm 6mm; counter-reset: p; }
+.points li { counter-increment: p; display: grid; grid-template-columns: 8mm 1fr; align-items: start; }
+.points li::before { content: counter(p); font: 800 19px/1 var(--font-titre); color: var(--bleu); }
+.points h3 { font-size: 14.5px; margin-bottom: .6mm; }
+.points p { font-size: 13.5px; line-height: 1.38; color: #2c3a52; }
+
+table { width: 100%; border-collapse: collapse; font-size: 13px; line-height: 1.35; }
+th, td { border: 1px solid var(--trait); padding: 1.6mm 2.4mm; text-align: left; vertical-align: top; }
+thead th { background: var(--encre); color: #fff; font: 600 11px/1.2 var(--font-donnees); letter-spacing: .06em; text-transform: uppercase; }
+tbody th { background: var(--fond-doux); font-weight: 600; width: 22%; }
+.tableau-defile { overflow-x: auto; }
+.sources { font-size: 11.5px; color: var(--discret); line-height: 1.4; }
+
+.bas { display: flex; justify-content: space-between; align-items: flex-end; gap: 6mm; border-top: 1px solid var(--trait); padding-top: 3mm; margin-top: auto; }
+.preuve { font-size: 12.5px; max-width: 80mm; }
+.preuve b { color: var(--cuivre); }
+.pied-logos { display: flex; gap: 8mm; align-items: flex-end; }
+.pied-logos figure { margin: 0; display: grid; gap: 1.5mm; justify-items: center; }
+.pied-logos figcaption { font: 500 7.5px/1.2 var(--font-donnees); letter-spacing: .08em; text-transform: uppercase; color: var(--discret); text-align: center; max-width: 60mm; }
+.pied-logos .logos { display: flex; gap: 3mm; align-items: center; }
+.pied-logos img { height: 8mm; }
+.droits { font: 500 9px/1.2 var(--font-donnees); color: var(--discret); text-align: center; }
+
+@media screen and (max-width: 640px) {
+  body { background: var(--papier); font-size: 16px; }
+  .feuille { margin: 0; padding: 18px 16px 22px; box-shadow: none; gap: 18px; }
+  .haut { flex-direction: column; align-items: flex-start; }
+  .public { text-align: left; }
+  h1 { font-size: 25px; }
+  .points { grid-template-columns: 1fr; gap: 14px; }
+  .points p, .reserve { font-size: 15px; }
+  .reserves { grid-template-columns: 1fr; }
+  table, tbody, tr, th, td { display: block; width: 100%; font-size: 15px; }
+  thead { display: none; }
+  tbody tr { border: 1px solid var(--trait); border-radius: 6px; margin-bottom: 10px; overflow: hidden; }
+  tbody th { width: 100%; border: 0; background: var(--encre); color: #fff; }
+  tbody td { border: 0; border-top: 1px solid var(--trait); }
+  tbody td::before { content: attr(data-label); display: block; font: 600 11px/1.3 var(--font-donnees); letter-spacing: .06em; text-transform: uppercase; color: var(--cuivre); margin-bottom: 2px; }
+  .bas { flex-direction: column; align-items: flex-start; }
+  .pied-logos { flex-wrap: wrap; }
+}
+@media print {
+  body { background: none; font-size: 13px; }
+  .feuille { margin: 0; max-width: none; zoom: .8; width: 262.5mm; height: 371.2mm; overflow: hidden; box-shadow: none; padding: 10mm 15mm 8mm; gap: 4mm; }
+  .boutons { display: none; }
+  .tableau-defile { overflow: visible; }
+}
+</style>
+</head>
+<body>
+<main class="feuille">
+  <header class="haut">
+    <div class="marque"><img src="logos/web-verihash-pro.png" alt="Logo VériHash Pro™"><div><div class="marque-nom">VériHash Pro<span>™</span></div><div class="signature">la preuve photo souveraine</div></div></div>
+    <div class="public">Fiche à emporter · Conférence du<br>Club Logistique du Sud-Ouest · 10/12/2026</div>
+  </header>
+
+  <section>
+    <div class="etiquette">Fiche réflexe · transport et logistique</div>
+    <h1>Palette abîmée, manquant, retard : <em>les 10 réflexes</em> pour constituer votre dossier</h1>
+    <p class="chapo">Le litige se gagne souvent avant le procès : au chargement et à la livraison. À afficher au quai et au service litiges.</p>
+  </section>
+
+  <div class="boutons">
+    <a class="plein" href="Fiche-reflexe-litige-transport-logistique.pdf" download>Télécharger la fiche (PDF, A4)</a>
+    <button type="button" onclick="window.print()">Imprimer</button>
+  </div>
+
+  <section class="quai">
+    <h2>Au quai, avant de signer</h2>
+    <ol>
+      <li>Compter, contrôler l'état et l'emballage, <b>photographier avant de signer</b>.</li>
+      <li>Écrire sur le bon de livraison une <b>réserve précise et motivée</b>, qui renvoie aux photos.</li>
+      <li>La confirmer par une <b>lettre de réserve</b> en recommandé (ou acte de commissaire de justice), <b>dans le délai</b>.</li>
+    </ol>
+    <div class="reserves">
+      <div class="reserve non"><b>✗ Réserve sans valeur</b>« Sous réserve de déballage » : trop vague.</div>
+      <div class="reserve oui"><b>✓ Réserve utile</b>« Palette 3/20 : film déchiré côté droit, 6 cartons écrasés, photos prises à 14 h 05 en présence du chauffeur. »</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="etiquette">Les 10 points du dossier</div>
+    <ol class="points">
+      <li><div><h3>Identifier les parties et les contrats</h3><p>Donneur d'ordre, commissionnaire, transporteur, sous-traitant, entrepôt ; contrat, conditions générales, contrat type applicable.</p></div></li>
+      <li><div><h3>Qualifier le litige</h3><p>Perte, avarie, retard ou facturation : les règles et les délais ne sont pas les mêmes.</p></div></li>
+      <li><div><h3>Identifier le régime</h3><p>Transport national (Code de commerce, contrats types), international routier (CMR), commission de transport, dépôt ou prestation logistique.</p></div></li>
+      <li><div><h3>Réunir les documents de transport</h3><p>Ordres de transport, lettres de voiture, bons de livraison signés, avec leurs réserves.</p></div></li>
+      <li><div><h3>Vérifier les réserves : forme et date</h3><p>Écrites, précises, motivées ; confirmées par lettre de réserve dans le délai. Un simple e-mail ne suffit pas en transport national.</p></div></li>
+      <li><div><h3>Rassembler photos et données d'origine</h3><p>Fichiers originaux plutôt que captures d'écran ou photos passées par une messagerie ; relevés de température et de position s'il y en a.</p></div></li>
+      <li><div><h3>Conserver les échanges écrits</h3><p>E-mails, messages ; noter la date et l'interlocuteur de chaque appel.</p></div></li>
+      <li><div><h3>Identifier chaque intervenant</h3><p>Chauffeur, immatriculation, sous-traitant, réceptionnaire, heure de chaque étape.</p></div></li>
+      <li><div><h3>Chiffrer et justifier le préjudice</h3><p>Factures, valeur, frais. L'indemnité est souvent plafonnée (contrats types ; 8,33 DTS par kilo en CMR) : pensez à la déclaration de valeur.</p></div></li>
+      <li><div><h3>Surveiller les délais</h3><p>Délais de réserve et de prescription : voir le tableau ci-dessous.</p></div></li>
+    </ol>
+  </section>
+
+  <section>
+    <div class="etiquette">Les délais à connaître</div>
+    <div class="tableau-defile">
+    <table>
+      <thead><tr><th></th><th>Transport national</th><th>International (CMR)</th></tr></thead>
+      <tbody>
+        <tr><th>Dommage apparent</th><td data-label="Transport national">Réserves à la livraison, puis lettre de réserve sous 3 jours (jours fériés non compris)</td><td data-label="International (CMR)">Réserves à la livraison</td></tr>
+        <tr><th>Dommage non apparent</th><td data-label="Transport national">Lettre de réserve sous 3 jours</td><td data-label="International (CMR)">Réserve écrite sous 7 jours (dimanches et jours fériés non compris)</td></tr>
+        <tr><th>Retard</th><td data-label="Transport national">Préjudice à prouver ; indemnité limitée au prix du transport (contrat type général, art. 24)</td><td data-label="International (CMR)">Réserve écrite sous 21 jours après la mise à disposition</td></tr>
+        <tr><th>Forme</th><td data-label="Transport national">Recommandé ou acte de commissaire de justice</td><td data-label="International (CMR)">Écrit</td></tr>
+        <tr><th>Délai pour agir en justice</th><td data-label="Transport national">1 an</td><td data-label="International (CMR)">1 an (3 ans en cas de dol)</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <p class="sources">Sources : Code de commerce, art. L133-1 (présomption de responsabilité du transporteur), L133-3 (lettre de réserve), L133-6 (prescription), L132-5 et L132-6 (commissionnaire de transport) ; convention CMR (Genève, 1956), art. 9, 17, 23, 30 et 32 ; contrat type général (décret n° 2017-461). Document d'information, qui ne constitue pas un conseil juridique : vérifiez chaque règle avec votre conseil pour votre situation.</p>
+
+  <footer class="bas">
+    <p class="preuve"><b>La photo du quai, datée et vérifiable.</b> VériHash Pro™ scelle la photo prise au chargement ou à la livraison et en fait une attestation vérifiable par QR code. En complément de vos réserves écrites.<br>verihash.vecteur31.fr · info@vecteur31.fr</p>
+    <div>
+      <div class="pied-logos">
+        <figure><figcaption>Accompagné par</figcaption><div class="logos"><img src="logos/web-bge-sud-ouest.png" alt="BGE Sud-Ouest"></div></figure>
+        <figure><figcaption>Membre de l'incubateur numérique toulousain Starter by La Mêlée</figcaption><div class="logos"><img src="logos/web-la-melee.png" alt="La Mêlée"><img src="logos/web-le-starter.png" alt="Le Starter, programme de pré-incubation de La Mêlée"></div></figure>
+      </div>
+      <p class="droits">© 2026 Vecteur 31 · VériHash Pro™</p>
+    </div>
+  </footer>
+</main>
+</body>
+</html>

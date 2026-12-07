@@ -33,14 +33,17 @@ p { margin: 0; }
 .marque-nom span { color: var(--cuivre); }
 .signature { font: 500 10.5px/1.2 var(--font-donnees); letter-spacing: .12em; text-transform: uppercase;
   color: var(--cuivre); margin-top: 5px; }
-.pied-logos { display: flex; justify-content: center; align-items: flex-end; gap: 14mm;
-  border-top: 1px solid var(--trait); padding-top: 4mm; }
-.pied-logos figure { margin: 0; display: grid; gap: 2mm; justify-items: center; }
-.pied-logos figcaption { font: 500 8.5px/1 var(--font-donnees); letter-spacing: .1em; text-transform: uppercase; color: var(--discret); }
+.pied-logos { display: flex; justify-content: center; align-items: flex-start; gap: 12mm;
+  border-top: 1px solid var(--trait); padding-top: 2.5mm; }
+.pied-logos figure { margin: 0; display: grid; gap: 1.2mm; justify-items: center; }
+.pied-logos figcaption { font: 700 9px/1.15 "Noto Sans", Arial, sans-serif; letter-spacing: .01em; color: #3a4558; }
 .pied-logos .logos { display: flex; gap: 4mm; align-items: center; }
-.pied-logos img { height: 9mm; }
+.pied-logos img { height: 7mm; }
+.pied-logos img.incubatest { height: 8.8mm; }
+.pied-logos .logos { min-height: 8.8mm; }
+.mention-cape { margin: 1.2mm 0 0; font: 400 7.6px/1.35 "Noto Sans", Arial, sans-serif; color: #3a4558; text-align: center; }
 
-.feuille { padding: 9mm 15mm 7mm; gap: 2.6mm; }
+.feuille { padding: 9mm 15mm 7mm; gap: 2.1mm; }
 .haut { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--trait); padding-bottom: 3.5mm; }
 .public { font: 500 10px/1.3 var(--font-donnees); letter-spacing: .1em; text-transform: uppercase; color: var(--discret); text-align: right; }
 h1 { font-size: 28px; font-weight: 800; letter-spacing: -.015em; }
@@ -160,7 +163,8 @@ https://verihash.vecteur31.fr</a></div>
 
 <div class="contact"><span><strong>Richard Bibas</strong> · Fondateur · VériHash Pro™ · Vecteur 31 · Toulouse</span><span><a href="tel:0766622285">07 66 62 22 85</a> · <a href="mailto:info@vecteur31.fr">info@vecteur31.fr</a></span></div>
 <footer class="pied-logos">
-  <figure><figcaption>Accompagné par</figcaption><div class="logos"><img src="logos/web-bge-sud-ouest.png" alt="BGE Sud-Ouest"></div></figure>
+  <figure><figcaption>En test d'activité au sein de</figcaption><div class="logos"><img class="incubatest" src="logos/web-incubatest-bge.jpg" alt="Incubatest par BGE"></div></figure>
   <figure><figcaption>Membre du Starter by La Mêlée</figcaption><div class="logos"><img src="logos/web-la-melee.png" alt="La Mêlée"><img src="logos/web-le-starter.png" alt="Le Starter, programme de pré-incubation de La Mêlée"></div></figure>
 </footer>
+<p class="mention-cape">Activité en test au sein d'Incubatest BGE — Association Altitude, 3 chemin du Pigeonnier de la Cépière, bât. C, 31100 Toulouse — SIRET 424 845 949 00116.<br>Richard Bibas, titulaire d'un contrat d'appui au projet d'entreprise (CAPE) jusqu'au 03/12/2027.</p>
 </main></body></html>

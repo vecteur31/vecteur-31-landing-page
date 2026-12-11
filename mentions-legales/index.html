@@ -74,7 +74,20 @@ footer.pied { border-top:1px solid var(--trait); padding:28px 0 34px; margin-top
 .legal h2 { font-size:22px; margin:30px 0 10px; }
 .legal p, .legal li { font-size:16px; }
 .legal p + p { margin-top:8px; }
-@media (max-width:860px) { .g3,.g4,.g2 { grid-template-columns:1fr; } nav { gap:12px; } .hero { padding:36px 0 30px; } }
+img.photo { display:block; width:100%; height:auto; }
+.hero .cadre { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:44px; align-items:center; }
+.hero figure { margin:0; }
+.hero figure img { border-radius:8px; aspect-ratio:4/5; object-fit:cover; max-height:520px; }
+a.carte.avec-photo { padding:0; overflow:hidden; }
+a.carte.avec-photo img { aspect-ratio:3/2; object-fit:cover; }
+a.carte.avec-photo .texte { padding:16px 18px 18px; }
+.contact-grille { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:34px; align-items:center; }
+.contact-grille figure { margin:0; }
+.contact-grille figure img { border-radius:8px; aspect-ratio:3/2; object-fit:cover; }
+.contact-grille figcaption { font-size:13px; color:var(--discret); margin-top:6px; }
+@media (max-width:860px) { .g3,.g4,.g2 { grid-template-columns:1fr; } nav { gap:12px; } .hero { padding:36px 0 30px; }
+  .hero .cadre, .contact-grille { grid-template-columns:1fr; gap:24px; }
+  .hero figure img { aspect-ratio:16/10; max-height:300px; } }
 </style></head>
 <body>
 <header class="haut"><div class="cadre">
@@ -106,6 +119,11 @@ serveurs en France.</p>
 documents de ce site ne peuvent être reproduits sans autorisation écrite. Les logos d'Incubatest BGE, de La Mêlée et du
 Starter sont la propriété de leurs titulaires respectifs.</p>
 
+<h2>Crédits photos</h2>
+<p>Photos d'illustration issues de Pexels (licence Pexels, usage libre) : Tima Miroshnichenko (téléphone sur un chantier),
+Mikael Blomkvist (chantier), TwoSix ZeroFive (chargement d'un conteneur, image tirée d'une vidéo), Mathias Reding (agent de propreté),
+Johan Saenz (Toulouse, le Pont-Neuf). Les personnes photographiées n'ont aucun lien avec VériHash Pro™ et ne le recommandent pas.</p>
+
 <h2>Données personnelles</h2>
 <p>Ce site ne dépose aucun cookie, ne contient aucun outil de mesure d'audience et aucun formulaire : vous nous écrivez
 directement par e-mail. Les fiches d'essai en ligne gardent vos réponses dans votre appareil ; elles ne nous parviennent
@@ -118,7 +136,7 @@ effacement) : <a href="mailto:info@vecteur31.fr">info@vecteur31.fr</a>. Vous pou
 <p>VériHash Pro™ fournit une preuve photo datée, intègre et vérifiable. Il ne remplace ni un constat de commissaire de justice,
 ni les documents contractuels (procès-verbal de réception, réserves écrites, documents de transport). La valeur d'une preuve
 est appréciée par le juge, l'assureur ou le client selon le droit applicable.</p>
-<p style="margin-top:22px; color:var(--discret); font-size:14px">Dernière mise à jour : 7 décembre 2026.</p>
+<p style="margin-top:22px; color:var(--discret); font-size:14px">Dernière mise à jour : 11 décembre 2026.</p>
 </main>
 <footer class="pied"><div class="cadre">
   <div class="logos-pied">

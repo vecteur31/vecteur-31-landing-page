@@ -74,7 +74,20 @@ footer.pied { border-top:1px solid var(--trait); padding:28px 0 34px; margin-top
 .legal h2 { font-size:22px; margin:30px 0 10px; }
 .legal p, .legal li { font-size:16px; }
 .legal p + p { margin-top:8px; }
-@media (max-width:860px) { .g3,.g4,.g2 { grid-template-columns:1fr; } nav { gap:12px; } .hero { padding:36px 0 30px; } }
+img.photo { display:block; width:100%; height:auto; }
+.hero .cadre { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:44px; align-items:center; }
+.hero figure { margin:0; }
+.hero figure img { border-radius:8px; aspect-ratio:4/5; object-fit:cover; max-height:520px; }
+a.carte.avec-photo { padding:0; overflow:hidden; }
+a.carte.avec-photo img { aspect-ratio:3/2; object-fit:cover; }
+a.carte.avec-photo .texte { padding:16px 18px 18px; }
+.contact-grille { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:34px; align-items:center; }
+.contact-grille figure { margin:0; }
+.contact-grille figure img { border-radius:8px; aspect-ratio:3/2; object-fit:cover; }
+.contact-grille figcaption { font-size:13px; color:var(--discret); margin-top:6px; }
+@media (max-width:860px) { .g3,.g4,.g2 { grid-template-columns:1fr; } nav { gap:12px; } .hero { padding:36px 0 30px; }
+  .hero .cadre, .contact-grille { grid-template-columns:1fr; gap:24px; }
+  .hero figure img { aspect-ratio:16/10; max-height:300px; } }
 </style></head>
 <body>
 <header class="haut"><div class="cadre">
@@ -82,7 +95,7 @@ footer.pied { border-top:1px solid var(--trait); padding:28px 0 34px; margin-top
   <nav aria-label="Menu principal"><a href="#secteurs">Secteurs</a><a href="#preuve">La preuve</a><a href="#tarifs">Tarifs</a><a href="#contact">Contact</a><a class="bouton principal" href="https://verihash.vecteur31.fr/">Ouvrir l'application</a></nav>
 </div></header>
 <main>
-<section class="hero"><div class="cadre">
+<section class="hero"><div class="cadre"><div>
   <p class="question">« C'était déjà comme ça. » « Ce n'est pas moi. » Qui le prouve ?</p>
   <h1>La photo de terrain devient <em>une preuve vérifiable par tous.</em></h1>
   <p class="chapo">VériHash Pro™ est une application web pour téléphone. Elle scelle chaque photo au moment où elle est prise :
@@ -90,6 +103,8 @@ footer.pied { border-top:1px solid var(--trait); padding:28px 0 34px; margin-top
   l'expert vérifie lui-même l'attestation, d'un simple scan du QR code.</p>
   <div class="actions"><a class="bouton principal" href="https://verihash.vecteur31.fr/">Essayer gratuitement</a><a class="bouton secondaire" href="#preuve">Voir comment ça marche</a></div>
   <p class="note-essai">10 preuves offertes pendant 60 jours, sans carte bancaire. Rien à installer depuis une boutique d'applications.</p>
+  </div>
+  <figure><img class="photo" src="/photos/geste-photo-telephone.webp" width="800" height="1000" alt="Sur un chantier, une personne photographie une pièce avec son téléphone"></figure>
 </div></section>
 
 <section class="bloc doux" id="gestes"><div class="cadre">
@@ -106,9 +121,9 @@ footer.pied { border-top:1px solid var(--trait); padding:28px 0 34px; margin-top
   <div class="etiquette">Pour qui</div>
   <h2>Là où l'état des lieux se conteste.</h2>
   <div class="grille g3">
-    <a class="carte" href="/btp2026/"><h3>Artisans et PME du bâtiment</h3><p>Réception de chantier, travaux cachés, dégâts d'un autre corps d'état : montrez l'état exact de ce que vous avez livré.</p><span class="lien">Voir la page BTP →</span></a>
-    <a class="carte" href="/logistique/"><h3>Transport et logistique</h3><p>Chargement, livraison, passage entre deux maillons, retours : prouvez l'état de la marchandise au bon moment.</p><span class="lien">Voir la page logistique →</span></a>
-    <a class="carte" href="/bailleurs/"><h3>Bailleurs, régies et collectivités</h3><p>Nettoyage, encombrants, petits travaux : prouvez le travail réalisé, intervention par intervention.</p><span class="lien">Voir la page quartiers →</span></a>
+    <a class="carte avec-photo" href="/btp2026/"><img class="photo" src="/photos/secteur-btp.webp" width="720" height="480" loading="lazy" alt="Un chef de chantier et une ingénieure casqués font le point sur une tablette"><div class="texte"><h3>Artisans et PME du bâtiment</h3><p>Réception de chantier, travaux cachés, dégâts d'un autre corps d'état : montrez l'état exact de ce que vous avez livré.</p><span class="lien">Voir la page BTP →</span></div></a>
+    <a class="carte avec-photo" href="/logistique/"><img class="photo" src="/photos/secteur-logistique.webp" width="720" height="480" loading="lazy" alt="Un chariot élévateur charge une palette filmée dans un conteneur"><div class="texte"><h3>Transport et logistique</h3><p>Chargement, livraison, passage entre deux maillons, retours : prouvez l'état de la marchandise au bon moment.</p><span class="lien">Voir la page logistique →</span></div></a>
+    <a class="carte avec-photo" href="/bailleurs/"><img class="photo" src="/photos/secteur-proprete.webp" width="720" height="480" loading="lazy" alt="Un agent de propreté en tenue haute visibilité nettoie une place"><div class="texte"><h3>Bailleurs, régies et collectivités</h3><p>Nettoyage, encombrants, petits travaux : prouvez le travail réalisé, intervention par intervention.</p><span class="lien">Voir la page quartiers →</span></div></a>
   </div>
   <p class="limite">Transport et logistique : <a href="/fiche-reflexe/">la fiche réflexe en cas de litige</a> (10 points, délais de réserve).</p>
 </div></section>
@@ -153,11 +168,16 @@ footer.pied { border-top:1px solid var(--trait); padding:28px 0 34px; margin-top
 <section class="bloc" id="contact"><div class="cadre">
   <div class="etiquette">Contact</div>
   <h2>Une équipe locale, à Toulouse.</h2>
+  <div class="contact-grille">
+  <figure><img class="photo" src="/photos/toulouse-pont-neuf.webp" width="1000" height="666" loading="lazy" alt="Toulouse : le Pont-Neuf, la Garonne et le dôme de la Grave au soleil couchant"><figcaption>Toulouse, le Pont-Neuf et la Garonne.</figcaption></figure>
+  <div>
   <div class="contact-bloc">
     <p class="coord"><strong>Richard Bibas</strong>, fondateur<br><a href="mailto:info@vecteur31.fr">info@vecteur31.fr</a> · <a href="tel:+33766622285">07 66 62 22 85</a></p>
     <a class="bouton secondaire" href="/contact-richard-bibas.vcf">Enregistrer le contact</a>
   </div>
   <p class="limite">Démonstration de 30 minutes sur demande, dans vos locaux, sur le terrain ou en visioconférence. Assistance : <a href="mailto:support@vecteur31.fr">support@vecteur31.fr</a>.</p>
+  </div>
+  </div>
 </div></section>
 </main>
 <footer class="pied"><div class="cadre">

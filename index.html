@@ -43,6 +43,7 @@ section.bloc.doux { background:var(--fond-doux); border-top:0; }
 .etiquette { font:500 12px/1.2 var(--donnees); letter-spacing:.14em; text-transform:uppercase; color:var(--cuivre); margin-bottom:10px; }
 section.bloc h2 { font-size:clamp(24px,3.4vw,32px); font-weight:800; margin-bottom:22px; }
 .grille { display:grid; gap:18px; }
+.question-secteurs { width:calc((200% - 18px) / 3); text-align:center; color:var(--cuivre); font-weight:600; font-size:20px; margin:-6px 0 16px; text-wrap:balance; }
 .g3 { grid-template-columns:repeat(3,1fr); } .g4 { grid-template-columns:repeat(4,1fr); } .g2 { grid-template-columns:repeat(2,1fr); }
 .carte { border:1px solid var(--trait); border-top:3px solid var(--bleu); border-radius:4px; padding:18px; background:#fff; }
 .carte h3 { font-size:19px; margin-bottom:8px; }
@@ -85,7 +86,7 @@ a.carte.avec-photo .texte { padding:16px 18px 18px; }
 .contact-grille figure { margin:0; }
 .contact-grille figure img { border-radius:8px; aspect-ratio:3/2; object-fit:cover; }
 .contact-grille figcaption { font-size:13px; color:var(--discret); margin-top:6px; }
-@media (max-width:860px) { .g3,.g4,.g2 { grid-template-columns:1fr; } nav { gap:12px; } .hero { padding:36px 0 30px; }
+@media (max-width:860px) { .g3,.g4,.g2 { grid-template-columns:1fr; } .question-secteurs { width:auto; } nav { gap:12px; } .hero { padding:36px 0 30px; }
   .hero .cadre, .contact-grille { grid-template-columns:1fr; gap:24px; }
   .hero figure img { aspect-ratio:16/10; max-height:300px; } }
 </style></head>
@@ -120,6 +121,7 @@ a.carte.avec-photo .texte { padding:16px 18px 18px; }
 <section class="bloc" id="secteurs"><div class="cadre">
   <div class="etiquette">Pour qui</div>
   <h2>Là où l'état des lieux se conteste.</h2>
+  <p class="question-secteurs">Combien vous a coûté votre dernier litige ?</p>
   <div class="grille g3">
     <a class="carte avec-photo" href="/btp2026/"><img class="photo" src="/photos/secteur-btp.webp" width="720" height="480" loading="lazy" alt="Un chef de chantier et une ingénieure casqués font le point sur une tablette"><div class="texte"><h3>Artisans et PME du bâtiment</h3><p>Réception de chantier, travaux cachés, dégâts d'un autre corps d'état : montrez l'état exact de ce que vous avez livré.</p><span class="lien">Voir la page BTP →</span></div></a>
     <a class="carte avec-photo" href="/logistique/"><img class="photo" src="/photos/secteur-logistique.webp" width="720" height="480" loading="lazy" alt="Un chariot élévateur charge une palette filmée dans un conteneur"><div class="texte"><h3>Transport et logistique</h3><p>Chargement, livraison, passage entre deux maillons, retours : prouvez l'état de la marchandise au bon moment.</p><span class="lien">Voir la page logistique →</span></div></a>

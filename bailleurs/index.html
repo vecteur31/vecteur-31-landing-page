@@ -43,7 +43,7 @@ p { margin: 0; }
 .pied-logos .logos { min-height: 8.8mm; }
 .mention-cape { margin: 1.2mm 0 0; font: 400 7.6px/1.35 "Noto Sans", Arial, sans-serif; color: #3a4558; text-align: center; }
 
-.feuille { padding: 9mm 15mm 7mm; gap: 2.1mm; }
+.feuille { padding: 9mm 15mm 7mm; gap: 2.1mm; zoom: .92; width: calc(210mm / .92); height: calc(297mm / .92); }  /* échelle réduite (10/12/2026) : la mention du CAPE en bas de page était coupée ; la page reste un A4 plein */
 .haut { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--trait); padding-bottom: 3.5mm; }
 .public { font: 500 10px/1.3 var(--font-donnees); letter-spacing: .1em; text-transform: uppercase; color: var(--discret); text-align: right; }
 h1 { font-size: 28px; font-weight: 800; letter-spacing: -.015em; }
@@ -74,6 +74,8 @@ h1 em { font-style: normal; color: var(--cuivre); }
 .offres strong { display: block; font: 800 14.5px/1.2 var(--font-titre); font-stretch: 112%; color: var(--encre); }
 .offres b { color: var(--cuivre); }
 .lancement { grid-column: 1 / -1; font-size: 12px; text-align: center; color: var(--cuivre); font-weight: 600; }
+.qualif { grid-column: 1 / -1; font-size: 9.5px; text-align: center; color: var(--discret); line-height: 1.35; margin: 0; }
+.offres .qualif strong { display: inline; font: inherit; font-weight: 700; font-stretch: normal; color: var(--encre); }
 .action { display: grid; grid-template-columns: 1fr 1fr 29mm; gap: 5mm; align-items: center;
   background: var(--fond-doux); border-radius: 4px; padding: 3.5mm 5mm; margin-top: auto; }
 .offre h3 { font-size: 14.5px; margin-bottom: 1.2mm; }
@@ -144,14 +146,16 @@ h1 em { font-style: normal; color: var(--cuivre); }
     <h2>Rendre compte, sans ressaisie</h2>
     <p>Chaque attestation arrive par e-mail aux responsables désignés. Le chef d'équipe suit les preuves de son équipe dans l'application et les exporte en tableur pour le bilan.</p>
   </div>
-  <div class="chiffre"><div class="gros">0,26 € HT</div><div class="sous">par preuve avec l'offre Équipe<br>(79 € HT par mois, 300 preuves)</div></div>
+  <div class="chiffre"><div class="gros">0,26 € HT*</div><div class="sous">par preuve avec l'offre Équipe<br>(79 € HT par mois*, 300 preuves)</div></div>
   <p class="note">Les téléphones de vos équipes suffisent : aucun matériel à acheter. VériHash Pro™ apporte la preuve photo vérifiable ; il ne remplace ni les procédures de la collectivité ni le constat d'un agent assermenté.</p>
 </section>
 
 <section class="offres">
   <div><strong>Pack PoC Pilote · <b>1 500 € HT</b></strong>Bailleurs, régies, collectivités : 3 mois consécutifs pour tester sur le terrain, 5 utilisateurs, 1 000 preuves à se partager, accompagnement compris, + 200 € HT d&#x27;installation.</div>
-  <div><strong>Offre Équipe · <b>79 € HT/mois</b></strong>Ensuite : 5 comptes, 300 preuves par mois, 15 € HT par compte en plus, prise en main sur place.</div>
+  <div><strong>Offre Équipe · <b>79 € HT/mois*</b></strong>Ensuite : 5 comptes, 300 preuves par mois, 15 € HT par compte en plus, prise en main sur place.</div>
   <p class="lancement">Offre de lancement : −20 % la première année pour nos 20 premiers clients · 2 mois offerts à l'année · serveurs en France</p>
+  <p class="qualif mention-prix">* Devis gratuit sur demande. Prix de départ HT et frais de configuration en sus, selon votre besoin.</p>
+  
 </section>
 
 <section class="action">

@@ -43,7 +43,7 @@ p { margin: 0; }
 .pied-logos .logos { min-height: 8.8mm; }
 .mention-cape { margin: 1.2mm 0 0; font: 400 7.6px/1.35 "Noto Sans", Arial, sans-serif; color: #3a4558; text-align: center; }
 
-.feuille { padding: 9mm 15mm 7mm; gap: 2.6mm; }
+.feuille { padding: 9mm 15mm 7mm; gap: 2.6mm; zoom: .93; width: calc(210mm / .93); height: calc(297mm / .93); }  /* échelle réduite (10/12/2026, puis .93 le 14/12 pour la mention des prix) : la mention du CAPE en bas de page était coupée ; la page reste un A4 plein */
 .haut { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--trait); padding-bottom: 3.5mm; }
 .public { font: 500 10px/1.3 var(--font-donnees); letter-spacing: .1em; text-transform: uppercase; color: var(--discret); text-align: right; }
 h1 { font-size: 28px; font-weight: 800; letter-spacing: -.015em; }
@@ -82,6 +82,8 @@ h1 em { font-style: normal; color: var(--cuivre); }
 .offres strong { display: block; font: 800 14.5px/1.2 var(--font-titre); font-stretch: 112%; color: var(--encre); }
 .offres b { color: var(--cuivre); }
 .lancement { grid-column: 1 / -1; font-size: 12px; text-align: center; color: var(--cuivre); font-weight: 600; }
+.qualif { grid-column: 1 / -1; font-size: 9.5px; text-align: center; color: var(--discret); line-height: 1.35; margin: 0; }
+.offres .qualif strong { display: inline; font: inherit; font-weight: 700; font-stretch: normal; color: var(--encre); }
 .qr { text-align: center; font: 500 8.5px/1.3 var(--font-donnees); color: var(--discret); }
 .qr svg { width: 22mm; height: 22mm; display: block; margin: 0 auto 1.5mm; }
 .contact { display: flex; justify-content: space-between; font-size: 12.5px; }
@@ -145,16 +147,18 @@ h1 em { font-style: normal; color: var(--cuivre); }
 <section class="gain">
   <div>
     <h2>Un seul litige évité paie des mois d'abonnement</h2>
-    <p>Une retenue de garantie contestée sur un chantier de 30 000 € HT, c'est jusqu'à 1 500 € bloqués. L'offre Équipe revient à 0,26 € HT par preuve.</p>
+    <p>Une retenue de garantie contestée sur un chantier de 30 000 € HT, c'est jusqu'à 1 500 € bloqués. L'offre Équipe revient à 0,26 € HT* par preuve.</p>
   </div>
-  <div class="chiffre"><div class="gros">19 mois</div><div class="sous">d'offre Équipe<br>(79 € HT par mois, 5 comptes)</div></div>
+  <div class="chiffre"><div class="gros">19 mois</div><div class="sous">d'offre Équipe<br>(79 € HT par mois*, 5 comptes)</div></div>
   <p class="note">Exemple établi à partir de nos prix publics, hors offre de lancement ; montant en jeu hypothétique. Retenue de garantie plafonnée à 5 % du marché privé (loi n° 71-584 du 16 juillet 1971).</p>
 </section>
 
 <section class="offres">
-  <div><strong>Offre Artisan · <b>29 € HT/mois</b></strong>Artisan seul ou avec un apprenti : 2 comptes, 50 preuves par mois.</div>
-  <div><strong>Offre Équipe · <b>79 € HT/mois</b></strong>PME de 3 à 20 salariés : 5 comptes, 300 preuves par mois, prise en main sur place.</div>
+  <div><strong>Offre Artisan · <b>29 € HT/mois*</b></strong>Artisan seul ou avec un apprenti : 2 comptes, 50 preuves par mois.</div>
+  <div><strong>Offre Équipe · <b>79 € HT/mois*</b></strong>PME de 3 à 20 salariés : 5 comptes, 300 preuves par mois, prise en main sur place.</div>
   <p class="lancement">Offre de lancement : −20 % la première année pour nos 20 premiers clients · 2 mois offerts à l'année · serveurs en France</p>
+  <p class="qualif mention-prix">* Devis gratuit sur demande. Prix de départ HT et frais de configuration en sus, selon votre besoin.</p>
+  
 </section>
 
 
